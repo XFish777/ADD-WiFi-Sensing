@@ -1,0 +1,50 @@
+{
+  "model_ADD_DualBranch_v4.py": {
+    "origin": "src/model_ADD_DualBranch_v4.py",
+    "origin_sha256": "f5a867dacbaba9093bc1a04ef8ceb51cc0608fadda93b7a94b077e192d95a144",
+    "snapshot_sha256": "f5a867dacbaba9093bc1a04ef8ceb51cc0608fadda93b7a94b077e192d95a144",
+    "change": "byte-identical copy"
+  },
+  "dataset_dual_mimo_v4.py": {
+    "origin": "src/dataset_dual_mimo_v4.py",
+    "origin_sha256": "6d4971b95f109c1b2dab3914aed405b4667cfec3aaf87e74462c410dca6d6858",
+    "snapshot_sha256": "408bf41a21fa56426d5f70ee64fe5761c412f2b2736bbcf7fc3e6d952b0d92a5",
+    "change": "defer type annotations for Python 3.9; numerical operations unchanged"
+  },
+  "losses.py": {
+    "origin": "src/losses.py",
+    "origin_sha256": "1dc5e9302cdbe19e2f88a8c56c745c4ed1d5fcdccc118169034beaacb8b0bef9",
+    "snapshot_sha256": "1dc5e9302cdbe19e2f88a8c56c745c4ed1d5fcdccc118169034beaacb8b0bef9",
+    "change": "byte-identical copy"
+  },
+  "train_dualbranch.py": {
+    "origin": "src/train_dualbranch.py",
+    "origin_sha256": "de99af59a226a1d534db1a8449c85ba545f662c23588ca2b894f89454ae83568",
+    "snapshot_sha256": "de99af59a226a1d534db1a8449c85ba545f662c23588ca2b894f89454ae83568",
+    "change": "byte-identical copy"
+  },
+  "utils.py": {
+    "origin": "src/utils.py",
+    "origin_sha256": "1caed58691b6a269b56d5bded5859cebc6c414ded4f709cd85dc6250db98ad6d",
+    "snapshot_sha256": "1caed58691b6a269b56d5bded5859cebc6c414ded4f709cd85dc6250db98ad6d",
+    "change": "byte-identical copy"
+  },
+  "moric_doppler.py": {
+    "origin": "src/moric_doppler.py",
+    "origin_sha256": "6d960a75007eceaa465f20945641a6c38ac382c4184464645bddf9b5603c1069",
+    "snapshot_sha256": "6d960a75007eceaa465f20945641a6c38ac382c4184464645bddf9b5603c1069",
+    "change": "byte-identical copy"
+  },
+  "trustworthiness_eval.py": {
+    "origin": "src/trustworthiness_eval.py",
+    "origin_sha256": "61cd17759c3378f57194702e5903c799b5349181b44358e264dd0d5495aa22df",
+    "snapshot_sha256": "61cd17759c3378f57194702e5903c799b5349181b44358e264dd0d5495aa22df",
+    "change": "byte-identical copy"
+  },
+  "legacy_run_dualbranch_v5.py": {
+    "origin": "src/run_dualbranch_v5.py",
+    "origin_sha256": "863e3360895d71bc4987680a71ba052e40aa65b4eb0ecd2b4590a11a5711fccb",
+    "snapshot_sha256": "863e3360895d71bc4987680a71ba052e40aa65b4eb0ecd2b4590a11a5711fccb",
+    "change": "reference only; not the src5 entrypoint"
+  }
+}

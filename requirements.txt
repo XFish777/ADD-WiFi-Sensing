@@ -1,0 +1,7 @@
+numpy>=1.24,<3
+scipy>=1.10,<2
+PyWavelets>=1.4,<2
+scikit-learn>=1.2,<2
+matplotlib>=3.7,<4
+seaborn>=0.12,<1
+tqdm>=4.65,<5

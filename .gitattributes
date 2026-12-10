@@ -1,0 +1,2 @@
+# Preserve frozen numerical source hashes on Windows and Linux checkouts.
+* -text
